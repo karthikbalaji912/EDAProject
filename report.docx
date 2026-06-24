@@ -1,0 +1,22 @@
+EXPLORATORY DATA ANALYSIS (EDA) PROJECT
+Objective
+
+Analyze sales data to identify trends, patterns, and relationships.
+
+Tools Used
+Python
+Pandas
+Matplotlib
+Steps Performed
+1. Loaded dataset
+2. Generated statistical summary
+3. Analyzed correlations
+4. Visualized sales trends
+5. Identified insights
+Key Findings
+• Electronics products have higher prices.
+• Accessories have higher sales quantity.
+• Ratings are generally above 4.
+• Price and rating show a moderate relationship.
+Conclusion
+EDA helps understand patterns and trends before building machine learning models.
